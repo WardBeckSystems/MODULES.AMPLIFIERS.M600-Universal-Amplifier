@@ -30,6 +30,6 @@ This are considered by many to some of the best preamps out there.&nbsp;
 Aside from them sliding into the rack, these will need to wired up by a tech which is the reason they are being sold as non functioning.
 These are stock so it would be a good idea to have somebody look over them before they are put into use.
 
-![M600 - Universal Amplifier - 35999920 - 01.jpg](<M600 - Universal Amplifier - 35999920 - 01.jpg>)
-![M600 - Universal Amplifier - 35999920 - 02.jpg](<M600 - Universal Amplifier - 35999920 - 02.jpg>)
-![M600 - Universal Amplifier - 35999920 - 03.jpg](<M600 - Universal Amplifier - 35999920 - 03.jpg>)
+![M600 - Universal Amplifier - 35999920 - 01.jpg](<35999920 - 01.jpg>)
+![M600 - Universal Amplifier - 35999920 - 02.jpg](<35999920 - 02.jpg>)
+![M600 - Universal Amplifier - 35999920 - 03.jpg](<35999920 - 03.jpg>)

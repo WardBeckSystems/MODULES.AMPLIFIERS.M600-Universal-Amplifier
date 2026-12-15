@@ -17,9 +17,9 @@ International buyers contact me for a shipping estimate.
 I can rewire this for 220V at no extra charge for non US buyers.
 Thanks for looking.
 
-![M600 - Universal Amplifier - 36498410 - 01.jpg](<M600 - Universal Amplifier - 36498410 - 01.jpg>)
-![M600 - Universal Amplifier - 36498410 - 02.jpg](<M600 - Universal Amplifier - 36498410 - 02.jpg>)
-![M600 - Universal Amplifier - 36498410 - 03.jpg](<M600 - Universal Amplifier - 36498410 - 03.jpg>)
-![M600 - Universal Amplifier - 36498410 - 04.jpg](<M600 - Universal Amplifier - 36498410 - 04.jpg>)
-![M600 - Universal Amplifier - 36498410 - 05.jpg](<M600 - Universal Amplifier - 36498410 - 05.jpg>)
-![M600 - Universal Amplifier - 36498410 - 06.jpg](<M600 - Universal Amplifier - 36498410 - 06.jpg>)
+![M600 - Universal Amplifier - 36498410 - 01.jpg](<36498410 - 01.jpg>)
+![M600 - Universal Amplifier - 36498410 - 02.jpg](<36498410 - 02.jpg>)
+![M600 - Universal Amplifier - 36498410 - 03.jpg](<36498410 - 03.jpg>)
+![M600 - Universal Amplifier - 36498410 - 04.jpg](<36498410 - 04.jpg>)
+![M600 - Universal Amplifier - 36498410 - 05.jpg](<36498410 - 05.jpg>)
+![M600 - Universal Amplifier - 36498410 - 06.jpg](<36498410 - 06.jpg>)

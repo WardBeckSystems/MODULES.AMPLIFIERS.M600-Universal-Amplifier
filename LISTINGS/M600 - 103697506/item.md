@@ -100,6 +100,6 @@ OUTPUT LEVEL + 30dBm (1 watt) maximum
 
 PHASING The low terminal number of the input pair and the low terminal number of the output pair are in phase
 
-![M600 - Universal Amplifier - 103697506 - 01.jpg](<M600 - Universal Amplifier - 103697506 - 01.jpg>)
-![M600 - Universal Amplifier - 103697506 - 02.jpg](<M600 - Universal Amplifier - 103697506 - 02.jpg>)
-![M600 - Universal Amplifier - 103697506 - 03.jpg](<M600 - Universal Amplifier - 103697506 - 03.jpg>)
+![M600 - Universal Amplifier - 103697506 - 01.jpg](<103697506 - 01.jpg>)
+![M600 - Universal Amplifier - 103697506 - 02.jpg](<103697506 - 02.jpg>)
+![M600 - Universal Amplifier - 103697506 - 03.jpg](<103697506 - 03.jpg>)

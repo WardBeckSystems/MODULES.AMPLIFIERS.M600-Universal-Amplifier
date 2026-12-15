@@ -17,6 +17,6 @@ Shipping will be high  and I'd prefer local pickup.
 
 International buyers must contact me for shipping estimate.
 
-![M600 - Universal Amplifier - 89272393 - 01.jpg](<M600 - Universal Amplifier - 89272393 - 01.jpg>)
-![M600 - Universal Amplifier - 89272393 - 02.jpg](<M600 - Universal Amplifier - 89272393 - 02.jpg>)
-![M600 - Universal Amplifier - 89272393 - 03.jpg](<M600 - Universal Amplifier - 89272393 - 03.jpg>)
+![M600 - Universal Amplifier - 89272393 - 01.jpg](<89272393 - 01.jpg>)
+![M600 - Universal Amplifier - 89272393 - 02.jpg](<89272393 - 02.jpg>)
+![M600 - Universal Amplifier - 89272393 - 03.jpg](<89272393 - 03.jpg>)
