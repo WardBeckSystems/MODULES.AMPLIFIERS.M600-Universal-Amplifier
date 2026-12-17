@@ -18,6 +18,8 @@ Ward-Beck Systems M600, 1967|0. Wiki page: [M600 on WBSps.ca](https://wardbecksy
 
 **For sale:** [5 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1970 - M600 - P003 - 1-1.jpg](MANUALS/1970%20-%20M600%20-%20P003%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
