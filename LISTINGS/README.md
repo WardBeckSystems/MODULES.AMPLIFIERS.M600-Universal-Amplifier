@@ -4,7 +4,7 @@
 
 ## M600 - Universal Amplifier - 103697506
 
-**SOLD** · $3,994.92 · 2026|59-11-03 · Toronto, Canada · [details](<M600 - 103697506/item.md>)
+**SOLD** · $3,994.08 · 2026|59-11-03 · Toronto, Canada · [details](<M600 - 103697506/item.md>)
 
 <a href="M600%20-%20103697506/103697506%20-%2001.jpg"><img src="M600%20-%20103697506/103697506%20-%2001.jpg" width="200" alt="M600 - Universal Amplifier - 103697506 - 01.jpg"></a>
 <a href="M600%20-%20103697506/103697506%20-%2002.jpg"><img src="M600%20-%20103697506/103697506%20-%2002.jpg" width="200" alt="M600 - Universal Amplifier - 103697506 - 02.jpg"></a>

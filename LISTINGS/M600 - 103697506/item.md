@@ -1,6 +1,6 @@
 # M600 - Universal Amplifier - 103697506
 
-**SOLD** · $3,994.92 · 2026|59-11-03 · Toronto, Canada
+**SOLD** · $3,994.08 · 2026|59-11-03 · Toronto, Canada
 
 _Ward Beck m600 Preamps x8_
 
@@ -8,6 +8,19 @@ _Ward Beck m600 Preamps x8_
 - Seen on: Reverb
 - Condition: Excellent
 - Link: https://reverb.com/item/103697506-ward-beck-m600-preamps-x8
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 3,966.40 USD | SOLD |
+| 2026|59-12-14 | 3,973.29 USD | SOLD |
+| 2026|59-12-14 | 3,976.60 USD | SOLD |
+| 2026|59-12-14 | 3,981.58 USD | SOLD |
+| 2026|59-12-14 | 3,983.80 USD | SOLD |
+| 2026|59-12-14 | 3,986.29 USD | SOLD |
+| 2026|59-12-14 | 3,994.08 USD | SOLD |
+| 2026|59-12-14 | 3,994.92 USD | SOLD |
 
 ## Description
 
